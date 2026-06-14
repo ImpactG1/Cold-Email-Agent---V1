@@ -1,0 +1,16 @@
+Subject: {{target_role}} opportunity — {{sender_name}}
+
+---
+Hi {{prospect_first_name}},
+
+I hope you're doing well. My name is {{sender_name}}, and I'm a {{target_role}} with {{years_experience}} years of experience in {{skills}}.
+
+I'm reaching out because I'm actively exploring new opportunities and noticed your work at {{prospect_company_name}}. I'd love to connect and learn if you have any open roles that might be a fit.
+
+I've attached my resume for your review. You can also view my portfolio at {{portfolio_url}} or connect with me on LinkedIn: {{linkedin_url}}.
+
+Would you be open to a brief chat this week?
+
+Best regards,
+{{sender_name}}
+{{sender_email}}

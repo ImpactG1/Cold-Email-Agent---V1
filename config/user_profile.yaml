@@ -1,0 +1,22 @@
+# Your profile — used to fill template placeholders
+
+name: "Your Full Name"
+current_role: "Software Engineer"
+target_role: "Software Engineer"
+years_experience: 3
+
+skills:
+  - Python
+  - JavaScript
+  - React
+  - Node.js
+
+highlights:
+  - "Built scalable web applications serving 10k+ users"
+  - "Led a team of 3 on a product launch"
+
+portfolio_url: "https://yourportfolio.com"
+linkedin_url: "https://linkedin.com/in/yourprofile"
+
+# Local resume file attached to every email (PDF or DOCX)
+resume_path: "data/resume.pdf"
